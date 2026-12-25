@@ -44,7 +44,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 24 November 2026</p>
+    <p class="updated">Last updated: 25 December 2026</p>
 
     <p class="summary">
       <strong>Short version:</strong> BooksLove has no accounts and no server of
@@ -146,22 +146,45 @@
         <tbody>
           <tr>
             <td>Google Books API</td>
-            <td>Your search query or ISBN, and the app’s bundle identifier</td>
+            <td>Your search query or ISBN; the ISBN, title and author of books you import or fix; a genre for Discover; and the app’s bundle identifier</td>
             <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
           </tr>
           <tr>
             <td>Open Library (Internet Archive)</td>
-            <td>Your search query or ISBN</td>
+            <td>Your search query or ISBN; the ISBN, title and author of books you import or fix; and the names of series you open or follow</td>
             <td><a href="https://archive.org/about/terms.php" target="_blank" rel="noopener">archive.org terms &amp; privacy</a></td>
           </tr>
         </tbody>
       </table>
     </div>
     <p>
-      We do not attach your identity to these requests, and the app deliberately
-      does <strong>not</strong> send your library, your Apple ID, or which books
-      you own - only the individual search term needed to get results. Book cover
-      images are loaded directly from these services’ image servers.
+      Some features look books up without you typing a search:
+    </p>
+    <ul>
+      <li><strong>Importing a library.</strong> To find covers and details, the
+          app looks up each new book in your file by its ISBN, and by title and
+          author if the ISBN gives no match. The requests go out one after
+          another, so these services can see that the same internet address asked
+          about all of those books.</li>
+      <li><strong>Fixing missing details.</strong> <em>Fix my library</em> and
+          the list of imported books that need details send the ISBN, title and
+          author of the books being fixed. They run only when you start them. The same goes for finding a
+          cover for a book you add or edit by hand.</li>
+      <li><strong>Series.</strong> Opening a book or a series page can send the
+          name of the series to Open Library. If you follow a series and allow
+          new-release alerts, the app checks that name about once a day, also in
+          the background. Unfollow the series or turn the alerts off to stop
+          it.</li>
+      <li><strong>Discover and the daily picks.</strong> The app asks Google
+          Books for a genre, chosen from the genres you like. It does not say
+          which books that choice came from.</li>
+    </ul>
+    <p>
+      We do not attach your name, your Apple ID or any identifier of yours to
+      these requests. Your shelves, ratings, reading dates, notes and quotes are
+      <strong>never</strong> part of them. As with any website, each service sees
+      the internet address the request came from. Book cover images are loaded
+      directly from these services’ image servers.
     </p>
     <p>
       <strong>Checking for a newer version.</strong> About once a day the App Store
@@ -210,8 +233,29 @@
       These events <strong>never include personal or book-identifying data</strong>.
       For example, the search event records only that a search happened, not
       <em>what</em> you searched for; the rating event records only the star value
-      (rounded to a half-star), not which book. TelemetryDeck generates an
-      anonymous, non-reversible identifier and cannot be used to identify you.
+      (rounded to a half-star), not which book. TelemetryDeck
+      cannot use them to identify you.
+    </p>
+    <p>
+      Each event also carries technical details that the TelemetryDeck SDK adds
+      by itself:
+    </p>
+    <ul>
+      <li>your device model, screen size and iOS version;</li>
+      <li>the app version, and whether it came from the App Store or
+          TestFlight;</li>
+      <li>your language, region and time zone, and the time of the event;</li>
+      <li>how often you use the app: the date of the first session, the number of
+          sessions and of days used, and how long sessions last;</li>
+      <li>a random session number, and a scrambled (hashed) form of the
+          identifier Apple gives to one developer’s apps on your device. It lets
+          us count devices without knowing whose they are. It is not the
+          advertising identifier, and other developers’ apps get a different
+          one.</li>
+    </ul>
+    <p>
+      Starting with version 1.3.4, the app no longer sends accessibility settings,
+      such as larger text or reduced motion. Earlier versions included them.
     </p>
     <p>
       <strong>You can turn this off.</strong> <span class="app-path">Profile &rarr;
